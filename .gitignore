@@ -1,0 +1,15 @@
+# Go build/test outputs
+bin/
+*.out
+*.test
+*.exe
+*.log
+
+# Project-specific runtime files
+tasks.json
+test.txt
+
+# IDE configs
+.vscode/
+.idea/
+
